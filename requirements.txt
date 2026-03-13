@@ -1,0 +1,10 @@
+streamlit
+requests
+streamlit-geolocation
+vosk
+sounddevice
+opencv-python
+streamlit-folium
+folium
+deepface
+tf-keras
